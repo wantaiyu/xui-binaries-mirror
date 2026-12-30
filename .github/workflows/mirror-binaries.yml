@@ -125,4 +125,4 @@ jobs:
           git add -A
           git commit -q -m "${GM} ${TAG}"
           # 用 URL 里带 token 的方式推送，避免额外的 remote 配置
-          git push -f "https://x-access-token:${GH_TOKEN}@github.com/wantaiyu1/3x-ui.git" binaries:binaries
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/wantaiyu/xui-binaries-mirror.git" binaries:binaries
